@@ -1,3 +1,4 @@
+import streamlit as st
 import matplotlib.pyplot as plt
 from matplotlib.patches import Ellipse
 import random
@@ -130,4 +131,3 @@ ax.axis('off')
 
 # Wyświetlenie rysunku w Streamlit
 st.pyplot(fig)
-
