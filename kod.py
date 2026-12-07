@@ -1,6 +1,3 @@
-# Zapisujemy kod aplikacji do pliku app.py, aby można go było łatwo uruchomić w Streamlit
-with open('app.py', 'w', encoding='utf-8') as f:
-    f.write('''import streamlit as st
 import matplotlib.pyplot as plt
 from matplotlib.patches import Ellipse
 import random
@@ -104,7 +101,6 @@ for bx, by in broda_wspolrzedne:
 
 # Włosy wychodzące spod czapki (opcjonalnie)
 if pokaz_wlosy:
-    # Rysujemy proste białe/szare koła jako bujne włosy po bokach głowy
     narysuj_kolo(ax, -1.6, 2.0, 0.7, kolor_brody, 3.8)
     narysuj_kolo(ax, 1.6, 2.0, 0.7, kolor_brody, 3.8)
 
@@ -122,9 +118,9 @@ narysuj_kolo(ax, 0, 1.45, 0.32, '#D62828', 6)
 # 9. Czapka z białym otokiem i pomponem
 czapka_trojkat = plt.Polygon([[-2.0, 2.7], [2.0, 2.7], [0.2, 5.3]], color=kolor_stroju, zorder=6)
 ax.add_patch(czapka_trojkat)
-otok_czapki = plt.Rectangle((-2.15, 2.35), 4.3, 0.7, color=kolor_brody, zorder=7) # Otok ma kolor futerka
+otok_czapki = plt.Rectangle((-2.15, 2.35), 4.3, 0.7, color=kolor_brody, zorder=7)
 ax.add_patch(otok_czapki)
-narysuj_kolo(ax, 0.2, 5.4, 0.48, kolor_brody, 7) # Pompon ma kolor futerka
+narysuj_kolo(ax, 0.2, 5.4, 0.48, kolor_brody, 7)
 
 # Ustawienia wykresu
 ax.set_xlim(-10, 10)
@@ -134,5 +130,4 @@ ax.axis('off')
 
 # Wyświetlenie rysunku w Streamlit
 st.pyplot(fig)
-''')
-print("Plik app.py został pomyślnie wygenerowany!")
+
